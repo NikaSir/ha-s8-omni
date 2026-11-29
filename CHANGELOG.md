@@ -1,3 +1,7 @@
+## 1.0.9-beta007 / UI v1.0.14 — 2026-11-29
+
+- Update the Home Assistant Marketplace icon for light and dark themes.
+
 ## 1.0.9-beta006 / UI v1.0.14
 
 - Link compact indicators to the NikaS UI standard and remove the unused unsupported icon.

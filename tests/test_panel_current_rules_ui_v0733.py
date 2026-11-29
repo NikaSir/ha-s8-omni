@@ -142,9 +142,9 @@ class PanelCurrentRulesUiV0733Tests(unittest.TestCase):
         panel = json.loads((ROOT / "panel.json").read_text(encoding="utf-8"))["panel"]
         self.assertEqual("1.0.14", standard["ui_version"])
         self.assertIn('const UI_VERSION = "v1.0.14"', self.source)
-        self.assertIn('VERSION = "v1.0.9-beta006"', constants)
+        self.assertIn('VERSION = "v1.0.9-beta007"', constants)
         self.assertIn('DASHBOARD_VERSION = "v1.0.14"', constants)
-        self.assertEqual("1.0.9-beta006", manifest["version"])
+        self.assertEqual("1.0.9-beta007", manifest["version"])
         self.assertEqual("v1.0.14", panel["dashboard_version"])
 
 

@@ -13,7 +13,7 @@ class StableReleaseMetadataV100Tests(unittest.TestCase):
     def test_home_assistant_and_hacs_manifest_is_release_ready(self) -> None:
         manifest = json.loads((INTEGRATION / "manifest.json").read_text(encoding="utf-8"))
 
-        self.assertEqual("1.0.9-beta006", manifest["version"])
+        self.assertEqual("1.0.9-beta007", manifest["version"])
         self.assertEqual(["@NikaSir"], manifest["codeowners"])
         self.assertEqual("device", manifest["integration_type"])
         self.assertEqual("https://github.com/NikaSir/ha-s8-omni", manifest["documentation"])
@@ -28,11 +28,11 @@ class StableReleaseMetadataV100Tests(unittest.TestCase):
         panel = json.loads((ROOT / "panel.json").read_text(encoding="utf-8"))["panel"]
         standard = json.loads((ROOT / ".nikas-ui-standard.json").read_text(encoding="utf-8"))
 
-        self.assertIn('VERSION = "v1.0.9-beta006"', constants)
+        self.assertIn('VERSION = "v1.0.9-beta007"', constants)
         self.assertIn('DASHBOARD_VERSION = "v1.0.14"', constants)
         self.assertIn('const UI_VERSION = "v1.0.14"', source)
         self.assertEqual("v1.0.14", panel["dashboard_version"])
-        self.assertEqual(["Пылесос", "UI v1.0.14 / 1.0.9-beta006"], panel["navigation"]["header_center_lines"])
+        self.assertEqual(["Пылесос", "UI v1.0.14 / 1.0.9-beta007"], panel["navigation"]["header_center_lines"])
         self.assertEqual("1.0.14", standard["ui_version"])
 
     def test_every_frontend_child_import_uses_stable_release_cache_key(self) -> None:
