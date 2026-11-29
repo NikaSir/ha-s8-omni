@@ -1,5 +1,5 @@
 DOMAIN = "s8_omni"
-VERSION = "v1.0.9-beta006"
+VERSION = "v1.0.9-beta007"
 DASHBOARD_VERSION = "v1.0.14"
 
 PANEL_ID = "s8_omni"
