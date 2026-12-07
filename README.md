@@ -1,6 +1,6 @@
 # S8 OMNI for Home Assistant
 
-> Current HACS beta: [**1.0.9-beta005**](https://github.com/NikaSir/ha-s8-omni/releases/tag/1.0.9-beta005) / UI **v1.0.13**. Select the complete release tag **without a `v` prefix** and enable prereleases in HACS. This beta adds the NikaS variant B header and compact connection/freshness icons. Installed Home Assistant and iPhone acceptance remains pending; this is not a stable/Latest promotion.
+> Current HACS beta: [**1.0.9-beta007**](https://github.com/NikaSir/ha-s8-omni/releases/tag/1.0.9-beta007) / UI **v1.0.14**. Select the complete release tag **without a `v` prefix** and enable prereleases in HACS. This beta includes a Marketplace icon for light and dark themes and compact connection/freshness icons. Installed Home Assistant and iPhone acceptance remains pending.
 
 <p align="center">
   <img src="custom_components/s8_omni/brand/icon@2x.png" width="180" alt="S8 OMNI integration icon">
@@ -144,7 +144,7 @@ Do **not** keep S8 OMNI active in LocalTuya while testing this integration. Two 
 ### HACS custom repository
 
 1. Add this repository to HACS as a custom **Integration** repository.
-2. Open Download/Redownload and its version selector. For the current beta, select **`1.0.9-beta005` without `v`** explicitly; expose prereleases if your HACS version requires it. Do not rely on the default selection while both historical labels are published. See [release selection and expected versions](docs/RELEASES.md#current-published-beta--2026-11-19).
+2. Open Download/Redownload and its version selector. Enable prereleases and explicitly select **`1.0.9-beta007` without `v`**. See [release selection and expected versions](docs/RELEASES.md#current-published-beta).
 3. Restart Home Assistant.
 4. Go to **Settings → Devices & services → Add integration → S8 OMNI**.
 5. Enter the device IP address, Device ID, Local Key and protocol version (`3.3`).
