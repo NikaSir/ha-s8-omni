@@ -48,7 +48,7 @@ New protocol work starts from a new prerelease line. Map/Rooms, schedules, manua
 
 ## Current published beta
 
-The current HACS beta is [`1.0.9-beta007`](https://github.com/NikaSir/ha-s8-omni/releases/tag/1.0.9-beta007), published on 2026-11-29. It updates the Marketplace icon for light and dark themes ([PR #152](https://github.com/NikaSir/ha-s8-omni/pull/152)) and retains the compact connection/freshness icons aligned with NikaS v2.2 ([PR #150](https://github.com/NikaSir/ha-s8-omni/pull/150)).
+The current HACS beta is [`1.0.9-beta007`](https://github.com/NikaSir/ha-s8-omni/releases/tag/1.0.9-beta007), published on 2026-11-29. It updates the Marketplace icon for light and dark themes ([PR #151](https://github.com/NikaSir/ha-s8-omni/pull/151)) and retains the compact connection/freshness icons aligned with NikaS v2.2 ([PR #150](https://github.com/NikaSir/ha-s8-omni/pull/150)).
 
 | Item | Expected value |
 | --- | --- |
