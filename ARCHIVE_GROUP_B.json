@@ -1,0 +1,712 @@
+{
+  "schema": "nikas-branch-archive-v1",
+  "repository": "NikaSir/ha-s8-omni",
+  "created_date": "2026-12-20",
+  "group": "B",
+  "archive_branch": "archive/group-b-2026-12-20",
+  "warning": "Архив исходных Git-коммитов. Не сливать с main. Не удалять без независимого git bundle.",
+  "branches": [
+    {
+      "name": "docs/specialized-panel-standard-v12",
+      "sha": "a62109503e30cbe3db5c6685e60911deb8b81052",
+      "merged_pr": 55,
+      "squash_merge_sha": "eddf2e616352aaa1ce93b1cb0cb16711125e0568"
+    },
+    {
+      "name": "feat/approved-product-art-v075",
+      "sha": "c22f5957f74f3032fcf04455b499353e318964a8",
+      "merged_pr": 43,
+      "squash_merge_sha": "211822a6233b56f636529d6a8e5bc4d39aedb6da"
+    },
+    {
+      "name": "feat/connection-freshness-b054",
+      "sha": "7d639030b376e16be6e4595b67399c44523af233",
+      "merged_pr": 69,
+      "squash_merge_sha": "9e8107a58f6db80d059d937f8369f6f8bc52a793"
+    },
+    {
+      "name": "feat/gesture-canvas-v0715",
+      "sha": "8ee63b91081e6258096cb3ed6222dceb840e3c61",
+      "merged_pr": 58,
+      "squash_merge_sha": "220c3f050f813e496cc190095823d5fde3eeb966"
+    },
+    {
+      "name": "feat/hero-product-illustration-v067",
+      "sha": "c9c68ab07bc7622f61edcffbc63bed6eb182f1c1",
+      "merged_pr": 35,
+      "squash_merge_sha": "c9ca863b76d7c622c7356c0e6bc2f79b05055642"
+    },
+    {
+      "name": "feat/hero-render-quality-v066",
+      "sha": "9b28401a35066755f7964c5192a7ad6807f2d1c2",
+      "merged_pr": 34,
+      "squash_merge_sha": "a868aa9785bf248202a0bfa81314d84e1a95d9c7"
+    },
+    {
+      "name": "feat/hero-scale-product-v068",
+      "sha": "d10e909040e9aee94e835048da58ec0321ab8068",
+      "merged_pr": 36,
+      "squash_merge_sha": "4d1fe555c8301c04debe12cd7a2c07127a3ad588"
+    },
+    {
+      "name": "feat/hero-visual-polish-v065b",
+      "sha": "5b5ea68f5b66381787c1431871e6b72ad3bc5d8b",
+      "merged_pr": 33,
+      "squash_merge_sha": "54f094a90d0d572dc6a6ae36bf867a5007cd5a41"
+    },
+    {
+      "name": "feat/live-station-overview-v062",
+      "sha": "ff153b2128a1c857092d89cb22eb5eba860d55b7",
+      "merged_pr": 30,
+      "squash_merge_sha": "21052ba5d436533866c033737d33ee19b9a894fb"
+    },
+    {
+      "name": "feat/overview-target-polish-v063",
+      "sha": "a098f64d40e294864d017af59a28c44178ba50d6",
+      "merged_pr": 31,
+      "squash_merge_sha": "540d5363a06575e07c03fa8fdee9aac9d7e5d646"
+    },
+    {
+      "name": "feat/panel-ui-standard-v1-5",
+      "sha": "5ef93f4c4dfcf40d396e94c544661d9d88037c83",
+      "merged_pr": 66,
+      "squash_merge_sha": "1fa0614b47eb86da2da4497914b11b60ae896db5"
+    },
+    {
+      "name": "feat/target-overview-v064",
+      "sha": "5b3e04d5fe5ba0863542a4e42121f0c290eabe84",
+      "merged_pr": 32,
+      "squash_merge_sha": "2dfadb0f60d899e3bd1c3a51f43f9d0e2328b413"
+    },
+    {
+      "name": "feat/unified-integration-icon-20260902",
+      "sha": "d2ebfa823fb9284cbc7d6f6c359fcc8d63c8f501",
+      "merged_pr": 98,
+      "squash_merge_sha": "b2e85960dc353876b5c0777b19ce24eeb8354f92"
+    },
+    {
+      "name": "feat/v1.00-b001",
+      "sha": "50160f596e7883f7decb8db337079d7b65c2be89",
+      "merged_pr": 5,
+      "squash_merge_sha": "8d93e244b9a5a3010ffd5eebd2a1726467446361"
+    },
+    {
+      "name": "feat/v1.00-b003",
+      "sha": "7df15a805885501d429767dbdc4ee0b0210210e7",
+      "merged_pr": 7,
+      "squash_merge_sha": "1423d4715fd138e7314a2cabfc98899a3dd98207"
+    },
+    {
+      "name": "feat/v1.00-b004-panel",
+      "sha": "5ce26b17ca4f81f7bacf53847114f6633b19172e",
+      "merged_pr": 8,
+      "squash_merge_sha": "f614089ef99f04e1c2be3f68e6533ec849afdf5f"
+    },
+    {
+      "name": "feat/v1.00-b005-menu",
+      "sha": "866ba5d531bc1c409e26c369fe5a7e23958abb1f",
+      "merged_pr": 9,
+      "squash_merge_sha": "8cf63ffc3bfc54a524cd1a806ae837cc0bcd7e1a"
+    },
+    {
+      "name": "feat/v1.00-b006-panel-polish",
+      "sha": "6f89d0c97e576bbd378e063947a792b7c9999d9a",
+      "merged_pr": 10,
+      "squash_merge_sha": "5cda4a8c1ab2d47a3a0c8f55dd7bc8b61156191d"
+    },
+    {
+      "name": "feat/v1.00-b007-nikas-app-shell",
+      "sha": "7981d64de1b0e779c2d870e801501dd85478c925",
+      "merged_pr": 11,
+      "squash_merge_sha": "ad116ae8452e930e4a7fc969037a91a2f818cb54"
+    },
+    {
+      "name": "feat/v1.00-b010-full-width-tabbar",
+      "sha": "c8c0c55e64986bb15bb8d474779acbb9796926a2",
+      "merged_pr": 14,
+      "squash_merge_sha": "fecc51496ea4c97ed5f2aecec6ec4c449a069408"
+    },
+    {
+      "name": "feat/v1.00-b012-cleaning-drilldown",
+      "sha": "6bd8a8ef1db1f88b4795b48a17fe3bb5eb8ab402",
+      "merged_pr": 16,
+      "squash_merge_sha": "7c322f1349c42622a267d068af7e87b894e145a9"
+    },
+    {
+      "name": "feat/v1.00-b013-overview-cleaning-split",
+      "sha": "ec4ba9a74f8b6b2550eecb56a7a633918ea85484",
+      "merged_pr": 17,
+      "squash_merge_sha": "e587b988209dd3c0778b200040af31d69325d7ad"
+    },
+    {
+      "name": "feat/v1.00-b014-overview-status-cards",
+      "sha": "fc9e301bd0809a6d10885a19097675d355eea610",
+      "merged_pr": 18,
+      "squash_merge_sha": "87f714c2f170702322cd666029f03533ee1078f2"
+    },
+    {
+      "name": "feat/v1.00-b018-overview-compact",
+      "sha": "6e2568a7c24be0101cb737a79ebdde624483fa1d",
+      "merged_pr": 23,
+      "squash_merge_sha": "cfb4a566815dfe8fb04927135e99fdac569596a9"
+    },
+    {
+      "name": "feat/v1.00-b019-cleaning-summary",
+      "sha": "cfeabe130e9515607efe26c7dac43776e24a2b83",
+      "merged_pr": 24,
+      "squash_merge_sha": "afb4d7d2d06a9ff909e109d95a2a6f7cfa6da2a2"
+    },
+    {
+      "name": "feat/v1.00-b020-card-proportions",
+      "sha": "37c9a979ee73de5ad7e9d9ee138002ea35b115db",
+      "merged_pr": 25,
+      "squash_merge_sha": "dbda8bb1f0dfc2c0c3ac7d38b61c071076d975c9"
+    },
+    {
+      "name": "feat/v1.00-b021-cleaning-cards",
+      "sha": "feaffaaff26d27ac1862ef8ecd58f30325872dbb",
+      "merged_pr": 26,
+      "squash_merge_sha": "131afc6709932662a26e51a6b419f77e9b690528"
+    },
+    {
+      "name": "fix-command-surface-after-ui-restore",
+      "sha": "49feaa6546a6e142571bb9c5bbee027c79710740",
+      "merged_pr": 105,
+      "squash_merge_sha": "a18a6922309de72a616c764db2dad98966286fe9"
+    },
+    {
+      "name": "fix-return-chargego-trigger",
+      "sha": "fd6e22572748b0238e8b5ac17c73c3d16f469835",
+      "merged_pr": 108,
+      "squash_merge_sha": "ab53b7e92fe859346a9378eae2e3eaf5f72ad651"
+    },
+    {
+      "name": "fix-return-wait-for-standby",
+      "sha": "e2de454576d108e0b47c90b1bd676a8101f63a5b",
+      "merged_pr": 106,
+      "squash_merge_sha": "a29f5dfda6d8d68496e547ae14d2ba0a1af09fed"
+    },
+    {
+      "name": "fix-station-stop-button-unknown-state",
+      "sha": "bd0c73883b2acbeb8db24a1dc0d0419ca7ef1d4b",
+      "merged_pr": 107,
+      "squash_merge_sha": "1bd42882d16d47b601c3e1e55b569684176e8642"
+    },
+    {
+      "name": "fix/clean-mode-v0712",
+      "sha": "8395cccb73221734b8601b8d8e4a9c532dec6509",
+      "merged_pr": 50,
+      "squash_merge_sha": "51362eead31ac69a3c7e8a149bbbd9537d2c6ed2"
+    },
+    {
+      "name": "fix/cleaning-ui-v0732",
+      "sha": "87d63c38bfdd77fb19eba21e41f71f046f00a016",
+      "merged_pr": 86,
+      "squash_merge_sha": "ca7ad6df66ad7b6bade47e6e46c80743130d8840"
+    },
+    {
+      "name": "fix/confirmed-return-station-controls-v0740",
+      "sha": "3bb9d7d2af4ec8b85da96007672f94a75c7ac625",
+      "merged_pr": 97,
+      "squash_merge_sha": "590bb440383da1850afa4a2000d3d082da45a3e4"
+    },
+    {
+      "name": "fix/ios-scroll-viewport-v0.7.19",
+      "sha": "624943bdeb00de8a1da5c7cc9e36c2a25d9e3820",
+      "merged_pr": 70,
+      "squash_merge_sha": "dc0b71821ceaf5eb392cf573e1a6dd1e83fdcc5b"
+    },
+    {
+      "name": "fix/legend-contrast-v069",
+      "sha": "b1d9ebb11e7dd4dd3a03b69afefbc74ae7721081",
+      "merged_pr": 37,
+      "squash_merge_sha": "8bd168727bcae4894309e560842564fdc5d7dbf8"
+    },
+    {
+      "name": "fix/mobile-shell-v0721",
+      "sha": "c8dcdef372aa7d09e60f3cea4d41e00b6e155df8",
+      "merged_pr": 72,
+      "squash_merge_sha": "11e756530857c351f79689f9173cb88d64d144c9"
+    },
+    {
+      "name": "fix/mode-telemetry-v0711",
+      "sha": "a0baf381a22689081780dd298daab6475e5a8684",
+      "merged_pr": 49,
+      "squash_merge_sha": "95cee9043aaab864cfefe87974f1753a75624017"
+    },
+    {
+      "name": "fix/overview-polish-v0713",
+      "sha": "1939df820ea0e6f324104b192f4132d55d6c9547",
+      "merged_pr": 51,
+      "squash_merge_sha": "de2cd8e0e1f37bce2701d67c99d98d9e7cb80a2b"
+    },
+    {
+      "name": "fix/overview-polish-v0714",
+      "sha": "df7cc1975bad11a824aa8b2c8dcd1b1b08c69e59",
+      "merged_pr": 52,
+      "squash_merge_sha": "238365f4e60d1716a875bb7a123db29d3567f7e4"
+    },
+    {
+      "name": "fix/overview-state-grid-v0728",
+      "sha": "d3684b0348dfb0f79ec5367e85563dfad89b07f3",
+      "merged_pr": 81,
+      "squash_merge_sha": "1484f9c4a9f05466b3f51d82ce1ae7ce7fa92fec"
+    },
+    {
+      "name": "fix/overview-v076-static-product-art",
+      "sha": "a271ea841bc88af0481b820d732f79d9d6efd4a8",
+      "merged_pr": 44,
+      "squash_merge_sha": "c13cdd224b96fc72dbc4d8b767a1e65ae6c8c48c"
+    },
+    {
+      "name": "fix/overview-v077-static-jpeg",
+      "sha": "e63fd962257eff5fbb62cbb047615855e128a5e8",
+      "merged_pr": 45,
+      "squash_merge_sha": "cb8b98e2f402a7f7852ff622710bd809a6445c6c"
+    },
+    {
+      "name": "fix/overview-v079-upload",
+      "sha": "6e435d93452e178f9a5529101dce3a7a6903dc71",
+      "merged_pr": 47,
+      "squash_merge_sha": "b056b6735c54f17012ed308dfb678c8fdffae9ea"
+    },
+    {
+      "name": "fix/pause-dp2-only",
+      "sha": "a9d82cebf0c7852bdc259a7b3b9404db3c0a9eeb",
+      "merged_pr": 109,
+      "squash_merge_sha": "684aa31e368f07235e861a8aa0f4283b39b48df2"
+    },
+    {
+      "name": "fix/pause-resume-return-v0736",
+      "sha": "9ca24ddcdb80c69adc4e69dae0408974198cc5e8",
+      "merged_pr": 91,
+      "squash_merge_sha": "2ffafeb5c97cf920155ede2db532a77e2fecfb7d"
+    },
+    {
+      "name": "fix/preset-highlight-after-dom-patch-b093",
+      "sha": "dd77186a77484dbdc116b87de70f32370acdf593",
+      "merged_pr": 119,
+      "squash_merge_sha": "41d3c97a8371821642f606f2baf056423b1c6dd6"
+    },
+    {
+      "name": "fix/preset-immediate-dom-highlight-b092",
+      "sha": "233f0130c3041991138781eb93adb52b632e3e7a",
+      "merged_pr": 118,
+      "squash_merge_sha": "40ddef3e4dc72ba6111736f1353fcce29e88d172"
+    },
+    {
+      "name": "fix/preset-selection-after-readback-b091",
+      "sha": "0b7be460ec705a24dafd52c6421e073af4d03d00",
+      "merged_pr": 117,
+      "squash_merge_sha": "18ec236a0b5865e1e0f8885dbd04164d5a28c69f"
+    },
+    {
+      "name": "fix/product-art-asset-v071",
+      "sha": "7b7decd00a58465f9a80620b4f907175c3a7ec83",
+      "merged_pr": 39,
+      "squash_merge_sha": "d713b1f0a64f8cf63fca3627199ae8c08f46a190"
+    },
+    {
+      "name": "fix/product-art-blob-v072",
+      "sha": "f2168db815e50563790158d62ccd3a62f2cd4e05",
+      "merged_pr": 40,
+      "squash_merge_sha": "d5b1e6bc8a95b1d9f3783a1c6214516a6b6fba45"
+    },
+    {
+      "name": "fix/product-art-canvas-v073",
+      "sha": "79e9e2c74fd78c22526e376be2f6c2fa768706e1",
+      "merged_pr": 41,
+      "squash_merge_sha": "d9f6616ea56e9f0ade48896c45b42bd92bdd5ecd"
+    },
+    {
+      "name": "fix/product-art-png-v074",
+      "sha": "5d1f4161f47b866adca45375e641a305b9d677d5",
+      "merged_pr": 42,
+      "squash_merge_sha": "e4b6ac1963b0ca8f4818b7eced945867464069a3"
+    },
+    {
+      "name": "fix/protocol-water-safe-home-v0734",
+      "sha": "cf857e0a6669eb491a288a07c7c863ec1cf9da9c",
+      "merged_pr": 88,
+      "squash_merge_sha": "2f64d99adb4fec1d33673e44d82681e72e023d94"
+    },
+    {
+      "name": "fix/required-hacs-gate",
+      "sha": "204ae038768ac62f3abb2c33a2ed16c2980ea465",
+      "merged_pr": 131,
+      "squash_merge_sha": "1cfa4f58d7977e9bc99ced2442a5690b02691ff9"
+    },
+    {
+      "name": "fix/resource-strip-font-b053",
+      "sha": "4bf9e05ef2b1d0074a858084d15885530420854a",
+      "merged_pr": 68,
+      "squash_merge_sha": "d9d91928cbe0d1f514c78536e1a1b8b7abca50a8"
+    },
+    {
+      "name": "fix/resource-strip-typography-b051",
+      "sha": "fd124f004c17c4d6957623a8fca0181ddc94359b",
+      "merged_pr": 62,
+      "squash_merge_sha": "e5e2c8d57efb81d2431421b4d4459a3cc3f214c9"
+    },
+    {
+      "name": "fix/return-home-chargego-only-v0735",
+      "sha": "1e1d96320f1596fe428944a712a0510737309e1c",
+      "merged_pr": 89,
+      "squash_merge_sha": "49b8f89caf0521acf33e4c1d8ee658e5e26e0d78"
+    },
+    {
+      "name": "fix/return-via-pause-release",
+      "sha": "8af5d6e6f5a124757cf559fe8f0a5bc42e9a9729",
+      "merged_pr": 110,
+      "squash_merge_sha": "2b0505696e359bb184842ba64babb5f45912d3af"
+    },
+    {
+      "name": "fix/s8-autonomous-production-bundle",
+      "sha": "9f2a608c217bde15ab6fd35e15357b379437d370",
+      "merged_pr": 130,
+      "squash_merge_sha": "7f61c129ca52e963d91b78f7c1f42960bf694446"
+    },
+    {
+      "name": "brand/approved-icon",
+      "sha": "38ce6848a86035d03e8afb154b155898857b87a9",
+      "merged_pr": 67,
+      "squash_merge_sha": "b9781c3958e73e43946663c3d7d0e8f9e0f1b3e7"
+    },
+    {
+      "name": "cache/preset-module-b088",
+      "sha": "b0ea6a27cdbe2f64b48afda8f2d843d1cde15cf6",
+      "merged_pr": 114,
+      "squash_merge_sha": "33163878de44f80894900ad55f67748531db88ea"
+    },
+    {
+      "name": "chore/mit-license",
+      "sha": "c20253991d673420b590b2c51cb326a553c829d1",
+      "merged_pr": 4,
+      "squash_merge_sha": "8f540fec8841433d633350549768068beb519f75"
+    },
+    {
+      "name": "chore/nikas-brand-refresh-20260902",
+      "sha": "df9cd4fa69fd09fbc14ba373429825fad963eee1",
+      "merged_pr": 99,
+      "squash_merge_sha": "393addba869c120c4a59140275ff20fe63230ec3"
+    },
+    {
+      "name": "codex/beta-unified-header-20260914",
+      "sha": "b3bae776142293362029ef214cdcfbbeb3201417",
+      "merged_pr": 138,
+      "squash_merge_sha": "088959f35439dcfd5ed87e62a3e878e560774329"
+    },
+    {
+      "name": "codex/command-safety-v1",
+      "sha": "336114077cca2e3483f1963509b083bf63a018fa",
+      "merged_pr": 123,
+      "squash_merge_sha": "b6fe9c60035c90303f8423cd453ae5f26b248ade"
+    },
+    {
+      "name": "codex/fleet-maintenance-20260914",
+      "sha": "ec517fa42da27d62fce204fecda997cfd490ad88",
+      "merged_pr": 136,
+      "squash_merge_sha": "0780c62f793f95bd941d4b377dfcf2724168342e"
+    },
+    {
+      "name": "codex/hierarchical-title-navigation",
+      "sha": "59bf6fa8d45849206d80f6baf860c27838e7e3d7",
+      "merged_pr": 134,
+      "squash_merge_sha": "53b609d23183b86f5d016da80fcbdf6beb4c396b"
+    },
+    {
+      "name": "codex/pin-standard-documents-20260913",
+      "sha": "7966828bcf490760b8723a211ceeb9f8aed47525",
+      "merged_pr": 133,
+      "squash_merge_sha": "32ca842494fc467e71e6bb613e423f2188bfc5f2"
+    },
+    {
+      "name": "codex/refresh-completion-check",
+      "sha": "a5a6fe794045830f436fca69975e09771ae5c80b",
+      "merged_pr": 129,
+      "squash_merge_sha": "2ed8bacb5d3def6141aa118bd6994b036c9f2610"
+    },
+    {
+      "name": "codex/remove-duplicate-local-badge-v0.7.10",
+      "sha": "8db2606eead89e76ab196406fc89e91435244919",
+      "merged_pr": 48,
+      "squash_merge_sha": "c20f4a460583c6c1285b81190b9fa63100d78ed3"
+    },
+    {
+      "name": "codex/s8-release-1.0.0",
+      "sha": "a89ec3e9cd2fcb350b05ba0518b37d98e974dd4b",
+      "merged_pr": 125,
+      "squash_merge_sha": "b5dbd93a09d9e97c8d2bcc49e42b33cf168dc9e7"
+    },
+    {
+      "name": "codex/s8-service-grouping-b96",
+      "sha": "75840d71c20b6f72f565ed53333a3ab7499760d8",
+      "merged_pr": 122,
+      "squash_merge_sha": "a484d08c129bb78c4d7398624b035a87ab9c8193"
+    },
+    {
+      "name": "codex/s8-ui-density-b95",
+      "sha": "a7df085ffd5f7f1fdc271225e33fc359db8e3a7b",
+      "merged_pr": 121,
+      "squash_merge_sha": "c25a8f65d827a87ded4f0700777ea399f55c82d3"
+    },
+    {
+      "name": "codex/s8-unified-service-draft-b98",
+      "sha": "f9a80edf8677a4f72d9aaab39d2ca9e9e5e54dc4",
+      "merged_pr": 124,
+      "squash_merge_sha": "e181830f7b0c032e97ca58255b9b0a660fabd4ea"
+    },
+    {
+      "name": "codex/unified-header-v23-20260914",
+      "sha": "ca5c9382e71d2a8c001c55bafb8bcaabdd469afb",
+      "merged_pr": 137,
+      "squash_merge_sha": "c07f201d7a6ff0e926e0d785e1724aa1bd2fedea"
+    },
+    {
+      "name": "docs/specialized-panel-shell-v1",
+      "sha": "3e0746e0647e12b702c5350ebff24a6915731266",
+      "merged_pr": 53,
+      "squash_merge_sha": "42423910755491149c94a0d1d6a8ded5ae3b3a8a"
+    },
+    {
+      "name": "docs/specialized-panel-shell-v1-1",
+      "sha": "2b5328181b13b32b23722f73d42a31fb63227479",
+      "merged_pr": 54,
+      "squash_merge_sha": "097b63f706ac4b2957532b739800168886e31a79"
+    },
+    {
+      "name": "docs/specialized-panel-standard-v1-5",
+      "sha": "94e25a5db38557663c4fbb0642e5e46eba87ceed",
+      "merged_pr": 64,
+      "squash_merge_sha": "e89fd8337ff0d103eb9a929b3ded0c5f8482737f"
+    },
+    {
+      "name": "fix/s8-desktop-connection-badge",
+      "sha": "a2ed36526a864c4f425933657162ff88b20dfa87",
+      "merged_pr": 132,
+      "squash_merge_sha": "9adaff9ee7607cc629dd688b22bef3acbcfd3738"
+    },
+    {
+      "name": "fix/s8-dynamic-actions-v0723",
+      "sha": "4990bdf9bee36786cafe5b479570736e1eaa3492",
+      "merged_pr": 76,
+      "squash_merge_sha": "5a1a0284c36e886dcd98623696b590f336771289"
+    },
+    {
+      "name": "fix/s8-legacy-preset-highlight-v103",
+      "sha": "6e285e54ea18f535085b15ccd53913a63b2e2670",
+      "merged_pr": 128,
+      "squash_merge_sha": "030506000e1ea4ea652545ad488f445fdd73e289"
+    },
+    {
+      "name": "fix/s8-refresh-feedback-v101",
+      "sha": "37acab0c36a4e706487ee29754b153726b879be6",
+      "merged_pr": 126,
+      "squash_merge_sha": "69c7da514488f2c85511b1fed7fe5d276f799083"
+    },
+    {
+      "name": "fix/s8-refresh-layout-v102",
+      "sha": "c2f8b959470683d9f37404aefbc121dbe1a0cd61",
+      "merged_pr": 127,
+      "squash_merge_sha": "18868609455e3e792cb878f69761886c23a54fd5"
+    },
+    {
+      "name": "fix/service-layout-b052",
+      "sha": "8cf3dbb88ee65a56be5f8b9daaa4dee824b10efc",
+      "merged_pr": 65,
+      "squash_merge_sha": "b3c858f2517d3a7d7e460562c2717ac73593fbf5"
+    },
+    {
+      "name": "fix/stable-dom-v0720",
+      "sha": "d3c1109f8b77be78da733f7ab0c94b6631536e4f",
+      "merged_pr": 71,
+      "squash_merge_sha": "7166bc438ceb9c361e358fbc7e5b7031446cc0fa"
+    },
+    {
+      "name": "fix/station-start-without-telemetry",
+      "sha": "538a0c5bbd0bc27c2937686cae17c778eadd8c16",
+      "merged_pr": 135,
+      "squash_merge_sha": "85ec8aa08aac91a607713336f930f6dd4bf50b18"
+    },
+    {
+      "name": "fix/ui-mobile-audit-v0729",
+      "sha": "d7f78d2f116dd9cd15618be8102cf183a8789089",
+      "merged_pr": 82,
+      "squash_merge_sha": "bb2a4534c6856b5011c5c6c3b3cdd2a86935108a"
+    },
+    {
+      "name": "fix/ui-overview-composition-v0724",
+      "sha": "a008e663cbe49343488375daaff4323dd9f56c77",
+      "merged_pr": 77,
+      "squash_merge_sha": "2ea9cd966d99906e562709b496f58c91f04493f2"
+    },
+    {
+      "name": "fix/ui-overview-final-composition-v0725",
+      "sha": "d7fe1c78bcf418604ba77f35fada3a369be7d4c8",
+      "merged_pr": 78,
+      "squash_merge_sha": "a7ed224f782aeb362d11b9d30ac3b956be39a73b"
+    },
+    {
+      "name": "fix/ui-standard-v16-v0722",
+      "sha": "9bbff0bfce45080f12a7ba43cd177ca59baa2a15",
+      "merged_pr": 74,
+      "squash_merge_sha": "ca133c4613333509d0d1cb86e0d67d773426ed76"
+    },
+    {
+      "name": "fix/ui-unified-metrics-v0726",
+      "sha": "2837df0152bf7c100ef9426e970d28cfd77303fc",
+      "merged_pr": 79,
+      "squash_merge_sha": "6c863374e7ea3ca2d4827544b6b25ad9be19d9f6"
+    },
+    {
+      "name": "fix/user-preset-direct-selection-b094",
+      "sha": "a60b32e4ce50db703bf4d443a7923743c9510de6",
+      "merged_pr": 120,
+      "squash_merge_sha": "eff686b373e92e77f9efa11735143029891ad4fd"
+    },
+    {
+      "name": "fix/user-preset-highlight-b090",
+      "sha": "2eeb0e23e309951148518112ac91915b477cb4c0",
+      "merged_pr": 116,
+      "squash_merge_sha": "c5a1a80244a72a434aeaa4f4ac3ae490427d88a8"
+    },
+    {
+      "name": "fix/v0716-pinch-only",
+      "sha": "df174e633c6dad72b9c4a81982f8f9cab29ae270",
+      "merged_pr": 60,
+      "squash_merge_sha": "f5fb17da2b73518062741db4b8ef1375df48cbad"
+    },
+    {
+      "name": "fix/v0717-hero-fill-home-icon",
+      "sha": "e81bf29efcecd66141437b8925ec4d9680123a77",
+      "merged_pr": 61,
+      "squash_merge_sha": "8e573923062e857a45b1b3a1be28b54224e621ac"
+    },
+    {
+      "name": "fix/v1.00-b002-water-closed",
+      "sha": "f285a6faa9150861acc54c21a539e6e7a7d8b2f4",
+      "merged_pr": 6,
+      "squash_merge_sha": "574046e59ea5e6c7e844307a59c98394a229a9b9"
+    },
+    {
+      "name": "fix/v1.00-b015-standalone-frontend",
+      "sha": "ba365635b974b2c28426521318ad398e808b5a99",
+      "merged_pr": 19,
+      "squash_merge_sha": "f73845086a5a7c628bccdd2190f15d41ec64e37b"
+    },
+    {
+      "name": "fix/v1.00-b016-ui-fit-offline",
+      "sha": "ede0f75e53af93929ce660b0b3faa85365ac4e94",
+      "merged_pr": 20,
+      "squash_merge_sha": "abb48c1d81913da454604016527588a585424a97"
+    },
+    {
+      "name": "fix/v1.00-b017-panel-lifecycle",
+      "sha": "29a80797e52bf5486c72ec330bbfe3bfc61ba8ab",
+      "merged_pr": 22,
+      "squash_merge_sha": "96798289bc3c48b9dc7e1e84d1536bd9e734413d"
+    },
+    {
+      "name": "fix/v1.00-b022-ui-polish",
+      "sha": "c8c081aeaa0478af543687bb88a94ce7f9737bc6",
+      "merged_pr": 27,
+      "squash_merge_sha": "bbb177cca327eace8e6ce2800ba54bf709721660"
+    },
+    {
+      "name": "fix/verified-command-protocol-v0738",
+      "sha": "bd3c63d48e469907f922a9d8269ad4725bf0bf22",
+      "merged_pr": 94,
+      "squash_merge_sha": "647a5e1201d9316adf5d10f45416e0a6613cb376"
+    },
+    {
+      "name": "fix/verified-drying-stop-v0739",
+      "sha": "edb618f3a27e4edef47b106d44607603521938d9",
+      "merged_pr": 95,
+      "squash_merge_sha": "e5cc3c883758fda9bc6b3a950e40389751e1d41d"
+    },
+    {
+      "name": "rebuild/ui-standard-v17",
+      "sha": "42c25cd3fc261e37b1e420dab94e60653f3f8fe9",
+      "merged_pr": 84,
+      "squash_merge_sha": "7a775e0b60c20e37e213f671eba70f67ddbd5c16"
+    },
+    {
+      "name": "rebuild/ui-v0733-current-rules",
+      "sha": "01f2595dc0c90e708a9942a80f8ff157547f81c6",
+      "merged_pr": 87,
+      "squash_merge_sha": "abf0123faeafa60b5848aed8fe1ba31a91628497"
+    },
+    {
+      "name": "refactor/frontend-assets-v078",
+      "sha": "40ecd7064077afbee4db2dc20bcb22aaa7536a28",
+      "merged_pr": 46,
+      "squash_merge_sha": "fb36da973749ba00a90dc48b0be4d2ed6c80f011"
+    },
+    {
+      "name": "revert-operational-ui",
+      "sha": "eae11bba69baab1ceb6f1063aaa9f2890038a7aa",
+      "merged_pr": 104,
+      "squash_merge_sha": "e6d00a0dcba2f9d529cc430046ef82dc2eda3ba3"
+    },
+    {
+      "name": "standards/nikas-v2.2",
+      "sha": "72b3eb4b7b05547248f5fbea983c9f788ace6300",
+      "merged_pr": 100,
+      "squash_merge_sha": "4ecfcdd3765f022ecf2d5443d1d262e5ca41f0e1"
+    },
+    {
+      "name": "ui/cleaning-presets-v0742",
+      "sha": "e6a07ef178162531edee453bb56f1fd0826d8bb8",
+      "merged_pr": 111,
+      "squash_merge_sha": "187bcde35c17f8d3bea62b966043fce3327260d3"
+    },
+    {
+      "name": "ui/lider-title-plaque-v1.8",
+      "sha": "3a8f10f07d5d07bc2a7d86f3153ea4d0b9c9e8d1",
+      "merged_pr": 85,
+      "squash_merge_sha": "464a96e8c7dc3441c086d4e8669dd2d0dd14cd7e"
+    },
+    {
+      "name": "ui/nikas-shell-v0.4.0",
+      "sha": "d7d5398879e6e8f34ff33afc60d7f87955049b43",
+      "merged_pr": 12,
+      "squash_merge_sha": "3895acec9ce052c8dd4c239fb3b2b08980df22fb"
+    },
+    {
+      "name": "ui/overview-v0.7.27-state-art",
+      "sha": "4d83e36535e640ed7b29c4bf67c2eea79087023d",
+      "merged_pr": 80,
+      "squash_merge_sha": "1d0773e0eb923a1b8682f780755db7c15072a02a"
+    },
+    {
+      "name": "ui/presets-two-rows-b086",
+      "sha": "4bb00c967698c3fa91105579a74093ccc0d0ec7c",
+      "merged_pr": 112,
+      "squash_merge_sha": "c9b6d06fdf7e4413adb356db443d9dcbcf89add7"
+    },
+    {
+      "name": "ui/service-controls-selected-preset-b089",
+      "sha": "88c98efe10900f9fe795de65b5fcf3ace4af2ec2",
+      "merged_pr": 115,
+      "squash_merge_sha": "97ea6a257f634bd8bc612b0daac3264a2c00a9f9"
+    },
+    {
+      "name": "ui/user-presets-dialog-b087",
+      "sha": "00f2bb6f464a35fd39c4b68c5502aa13fed32788",
+      "merged_pr": 113,
+      "squash_merge_sha": "5b8fc567833336c608265f4b93d8c4f53126eceb"
+    },
+    {
+      "name": "ui/v1.00-b023-menu-typography",
+      "sha": "c0ff0e708d8789951333da58d331587c8364117b",
+      "merged_pr": 28,
+      "squash_merge_sha": "0e2f866961f2a0d4a2b6988df3cad6df1afbf098"
+    },
+    {
+      "name": "ui/v1.00-b024-station-density",
+      "sha": "87045b78cb5820e7c9beff99716cb27bd2e28c5d",
+      "merged_pr": 29,
+      "squash_merge_sha": "78299b620be9138a70f4a23e03b991f66ba52038"
+    }
+  ]
+}
