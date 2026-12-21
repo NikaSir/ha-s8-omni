@@ -63,6 +63,9 @@ class S8LocalConnectionBinary(S8OmniEntity, BinarySensorEntity):
     _attr_name = "Локальное соединение"
     _attr_device_class = BinarySensorDeviceClass.CONNECTIVITY
     _attr_entity_category = EntityCategory.DIAGNOSTIC
+    # Keep the live timestamp for consumers, but avoid duplicating its history.
+    # The last_telemetry timestamp sensor remains the historical source.
+    _unrecorded_attributes = frozenset({"last_successful_update"})
 
     def __init__(self, coordinator):
         super().__init__(coordinator, "local_connection")

@@ -76,6 +76,8 @@ When local communication is disconnected or cannot be confirmed:
 - telemetry age remains visible so the last successful update can be diagnosed;
 - raw/last-known context may still be inspected on the technical Diagnostics screen, but is not promoted as current operational state.
 
+The local connection entity retains its live `last_successful_update` attribute, including the exact timestamp after each successful poll. Recorder omits that duplicate attribute from newly stored history; the `last_telemetry` timestamp sensor is the historical source when recorded. Connection state, poll state, telemetry status, thresholds and snapshot presence remain unchanged. This reduces distinct stored attribute payloads, not necessarily the number of state rows. Existing history is not removed.
+
 ### Panel lifecycle when the robot is offline
 
 Starting with `v1.00_b017`, the S8 OMNI application shell no longer depends on a successful first Tuya poll.
