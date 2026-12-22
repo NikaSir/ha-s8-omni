@@ -1,8 +1,8 @@
 # S8 OMNI current beta acceptance
 
-This checklist targets the published HACS beta `1.0.9-beta007`, runtime integration `v1.0.9-beta007` and panel `UI v1.0.14`. Select the unprefixed tag listed in the [release policy](RELEASES.md#current-published-beta). Physical acceptance of this beta remains pending.
+This checklist targets the HACS beta release target `1.0.9-beta008`, runtime integration `v1.0.9-beta008` and panel `UI v1.0.14`. Select the unprefixed tag listed in the [release policy](RELEASES.md#current-published-beta). Physical acceptance of this beta remains pending.
 
-Before device-side testing, back up Home Assistant and disable **only S8 OMNI** in LocalTuya. Do not run Smart Life and `ha-s8-omni` as competing local clients during command verification.
+Before device-side testing, back up Home Assistant. Keep the existing approved local integration configuration; do not enable a duplicate S8 OMNI integration. Device commands or deliberate connectivity interruptions require separate approval. The passive Recorder check does not require either.
 
 ## Automated gate
 
@@ -30,8 +30,8 @@ These pre-existing baseline results are retained as history. Re-run the unchecke
 
 Record HA Core, HACS, iOS, Safari/Companion versions, connection route, date and selected HACS tag. Installation, restart and device commands require user approval. Run this sequence after installing the release candidate and restarting Home Assistant:
 
-- [ ] HACS selected tag and installed manifest version are both `1.0.9-beta007`.
-- [ ] Panel Diagnostics shows integration `v1.0.9-beta007` and UI `v1.0.14`, matching downloaded integration diagnostics.
+- [ ] HACS selected tag and installed manifest version are both `1.0.9-beta008`.
+- [ ] Panel Diagnostics shows integration `v1.0.9-beta008` and UI `v1.0.14`, matching downloaded integration diagnostics.
 
 1. **At the dock**
    - [ ] Overview shows a green filled connection cloud and a green circled freshness check. Diagnostics says `Локально` and `Данные актуальны`.
@@ -68,7 +68,7 @@ Record HA Core, HACS, iOS, Safari/Companion versions, connection route, date and
 
 7. **Installed frontend**
    - [ ] A cold local-LAN load and a cold Home Assistant Cloud/Nabu Casa load show `UI v1.0.14`.
-   - [ ] Header shows both complete versions `UI v1.0.14 / 1.0.9-beta007` on one line, including at 320px. Verify black refresh on white in light mode and white on a dark neutral surface in dark mode. Fixed Bottom Tab Bar, long vertical scroll, iOS safe areas, pinch/pan and two-finger reset remain correct.
+   - [ ] Header shows both complete versions `UI v1.0.14 / 1.0.9-beta008` on one line, including at 320px. Verify black refresh on white in light mode and white on a dark neutral surface in dark mode. Fixed Bottom Tab Bar, long vertical scroll, iOS safe areas, pinch/pan and two-finger reset remain correct.
    - [ ] The Marketplace icon is legible in light and dark themes.
    - [ ] No `Unable to load custom panel`, `Configuration error`, white remount flash or historical panel-module request appears.
    - [ ] The Header title opens `/home/overview`, independent of the entry route and saved browser history.
@@ -81,7 +81,7 @@ Record HA Core, HACS, iOS, Safari/Companion versions, connection route, date and
 
 Download diagnostics from **Settings → Devices & services → S8 OMNI** and verify:
 
-- [ ] integration version is `v1.0.9-beta007` and dashboard version is `v1.0.14`;
+- [ ] integration version is `v1.0.9-beta008` and dashboard version is `v1.0.14`;
 - [ ] Host/IP, Device ID and Local Key are redacted;
 - [ ] raw map, path, command, timer and account payloads are absent;
 - [ ] normalized robot/station/composite state and known safe scalar datapoints remain available.
