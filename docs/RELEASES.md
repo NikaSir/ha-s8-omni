@@ -48,7 +48,23 @@ New protocol work starts from a new prerelease line. Map/Rooms, schedules, manua
 
 ## Current published beta
 
-The current HACS beta is [`1.0.9-beta007`](https://github.com/NikaSir/ha-s8-omni/releases/tag/1.0.9-beta007), published on 2026-11-29. It updates the Marketplace icon for light and dark themes ([PR #151](https://github.com/NikaSir/ha-s8-omni/pull/151)) and retains the compact connection/freshness icons aligned with NikaS v2.2 ([PR #150](https://github.com/NikaSir/ha-s8-omni/pull/150)).
+The release target is [`1.0.9-beta008`](https://github.com/NikaSir/ha-s8-omni/releases/tag/1.0.9-beta008): Recorder diagnostic timestamp optimization ([PR #154](https://github.com/NikaSir/ha-s8-omni/pull/154)). Publish only after the release-only PR and the exact main commit pass the required CI gates and manifest-tag preflight. Until the GitHub Release is published, beta007 remains the published beta.
+
+| Item | Expected value |
+| --- | --- |
+| HACS tag and manifest version | `1.0.9-beta008` |
+| GitHub Release title | `NikaS S8 OMNI 1.0.9-beta008 / UI v1.0.14` |
+| Source commit | Exact reviewed main commit identified by the immutable release tag |
+| Runtime integration version | `v1.0.9-beta008` |
+| Panel/diagnostics UI version | `v1.0.14` |
+| Publication | Pre-release |
+| Minimum Home Assistant | `2026.8.0` |
+
+Select the complete unprefixed tag after publication. Delivery uses the standard GitHub source archive; installed acceptance and the new 24-hour Recorder comparison remain pending. See [TESTING.md](TESTING.md) and [CHANGELOG.md](../CHANGELOG.md).
+
+## Historical published beta — 2026-11-29
+
+The preceding HACS beta was [`1.0.9-beta007`](https://github.com/NikaSir/ha-s8-omni/releases/tag/1.0.9-beta007), published on 2026-11-29. It updates the Marketplace icon for light and dark themes ([PR #151](https://github.com/NikaSir/ha-s8-omni/pull/151)) and retains the compact connection/freshness icons aligned with NikaS v2.2 ([PR #150](https://github.com/NikaSir/ha-s8-omni/pull/150)).
 
 | Item | Expected value |
 | --- | --- |
@@ -62,7 +78,7 @@ The current HACS beta is [`1.0.9-beta007`](https://github.com/NikaSir/ha-s8-omni
 
 [Repository checks](https://github.com/NikaSir/ha-s8-omni/actions/runs/46301379989) and the [release-tag check](https://github.com/NikaSir/ha-s8-omni/actions/runs/46301912248) passed for the published source. Installed Home Assistant and iPhone acceptance remains pending. Follow [TESTING.md](TESTING.md).
 
-Select the complete `1.0.9-beta007` tag in HACS. Delivery uses the standard GitHub source archive. See [CHANGELOG.md](../CHANGELOG.md) for previous revisions.
+For rollback to this preceding release, select the complete `1.0.9-beta007` tag in HACS. Delivery uses the standard GitHub source archive. See [CHANGELOG.md](../CHANGELOG.md) for previous revisions.
 
 ## Historical published beta — 2026-11-04
 

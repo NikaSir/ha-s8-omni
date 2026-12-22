@@ -1,3 +1,9 @@
+## 1.0.9-beta008 / UI v1.0.14 — 2026-12-22
+
+- Reduce public diagnostic timestamp updates to one sample per minute during uninterrupted successful local polling (PR #154).
+- Preserve the exact time internally, publish first success, failure and recovery edges immediately, and retain the actual polling interval, freshness threshold, operational entities and command readback.
+- Avoid recording the duplicate connection timestamp attribute. Unit tests simulate a full day of 5-second reads; live Recorder and device acceptance remain pending. No UI change.
+
 ## 1.0.9-beta007 / UI v1.0.14 — 2026-11-29
 
 - Update the Home Assistant Marketplace icon for light and dark themes.
