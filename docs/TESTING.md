@@ -86,6 +86,13 @@ Download diagnostics from **Settings → Devices & services → S8 OMNI** and ve
 - [ ] raw map, path, command, timer and account payloads are absent;
 - [ ] normalized robot/station/composite state and known safe scalar datapoints remain available.
 
+## Pending Recorder diagnostic optimization acceptance
+
+- [ ] With the default 5-second polling interval, observe exact response times in downloaded integration diagnostics and unchanged instantaneous telemetry age/status.
+- [ ] During a healthy quiet hour, the two public diagnostic timestamps change approximately once per minute, without interrupting updates to operational entities. Check full (not significant-only) history for both entities.
+- [ ] On an approved connection-loss/recovery test, verify immediate health changes and that the timestamp sensor retains the actual last successful response during failure, then publishes the first recovered response immediately. No new timestamp may be invented on failure.
+- [ ] Compare equal 24-hour Recorder windows before and after deployment; count state rows separately for the connection and timestamp entities, retain outage transitions, and identify concurrent Recorder changes. No device action or database purge is needed for the passive count.
+
 ## Current deliberate limits
 
 - General `vacuum.stop` is not exposed; Pause and the verified station-operation Stop controls remain separate.

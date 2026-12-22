@@ -76,6 +76,8 @@ When local communication is disconnected or cannot be confirmed:
 - telemetry age remains visible so the last successful update can be diagnosed;
 - raw/last-known context may still be inspected on the technical Diagnostics screen, but is not promoted as current operational state.
 
+The Recorder optimization samples the `last_telemetry` timestamp sensor and the connection entity's `last_successful_update` attribute at most once per 60 seconds during uninterrupted healthy polling. Both publish the first successful response, the exact final successful response on a failed normal poll, and the first recovery response immediately. The published timestamp is a factual sampled response time, not an exact live heartbeat; do not use it to calculate the 15-second freshness threshold. The coordinator retains the exact timestamp of every successful response, available in downloaded integration diagnostics; the `telemetry_age` sensor, connection state and `telemetry_status` continue using the real poll results and age. The 5-second default polling interval, configured freshness threshold (three poll intervals), device state updates and command readback are unchanged. Recorder also omits the duplicate connection timestamp attribute from recorded history; the timestamp sensor is the sampled historical source. Existing history is not removed. The expected reduction in unchanged-state history must be confirmed on the installed Home Assistant instance.
+
 ### Panel lifecycle when the robot is offline
 
 Starting with `v1.00_b017`, the S8 OMNI application shell no longer depends on a successful first Tuya poll.

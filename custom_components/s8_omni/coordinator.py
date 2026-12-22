@@ -18,6 +18,7 @@ from .const import (
     DEFAULT_CLEAN_MODE,
     DEFAULT_PROTOCOL_VERSION,
     DEFAULT_SCAN_INTERVAL,
+    DIAGNOSTIC_TIMESTAMP_INTERVAL_SECONDS,
     DOMAIN,
     DP_DUST,
     DP_MODE,
@@ -58,6 +59,9 @@ class S8OmniCoordinator(DataUpdateCoordinator):
         self.local_key = entry.data[CONF_LOCAL_KEY]
         self.protocol_version = entry.data.get(CONF_PROTOCOL_VERSION, DEFAULT_PROTOCOL_VERSION)
         self.last_successful_update: datetime | None = None
+        # Exact response time stays internal; publish a sampled diagnostic
+        # timestamp so a healthy, unchanged device does not churn Recorder.
+        self.diagnostic_last_successful_update: datetime | None = None
         self.last_poll_success: bool | None = None
         scan = int(
             entry.options.get(
@@ -193,6 +197,9 @@ class S8OmniCoordinator(DataUpdateCoordinator):
                 data = await self.hass.async_add_executor_job(self._read_sync)
         except Exception as err:
             self.last_poll_success = False
+            # Preserve the exact final successful response at the outage edge.
+            # This does not claim that a failed read supplied new telemetry.
+            self.diagnostic_last_successful_update = self.last_successful_update
             raise UpdateFailed(f"S8 OMNI local read failed: {err}") from err
 
         await self._async_accept_successful_data(data)
@@ -202,8 +209,18 @@ class S8OmniCoordinator(DataUpdateCoordinator):
         """Record one factual Tuya response without inventing missing datapoints."""
         # Connectivity describes the Tuya LAN transaction itself. Auxiliary local
         # bookkeeping must never turn a successful device response into "Нет связи".
+        previous_status = self.telemetry_status
+        now = datetime.now(timezone.utc)
         self.last_poll_success = True
-        self.last_successful_update = datetime.now(timezone.utc)
+        self.last_successful_update = now
+        published = self.diagnostic_last_successful_update
+        if (
+            previous_status != "current"
+            or published is None
+            or now < published
+            or now - published >= timedelta(seconds=DIAGNOSTIC_TIMESTAMP_INTERVAL_SECONDS)
+        ):
+            self.diagnostic_last_successful_update = now
         snapshot = self._trace_snapshot(data)
         if snapshot != self._last_trace_snapshot:
             self._last_trace_snapshot = snapshot

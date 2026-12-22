@@ -5,6 +5,7 @@ from homeassistant.helpers.entity import EntityCategory
 
 from .const import (
     DOMAIN,
+    DIAGNOSTIC_TIMESTAMP_INTERVAL_SECONDS,
     DP_CUSTOM_MODE,
     DP_DUST,
     DP_RESUME_CLEANING,
@@ -63,6 +64,9 @@ class S8LocalConnectionBinary(S8OmniEntity, BinarySensorEntity):
     _attr_name = "Локальное соединение"
     _attr_device_class = BinarySensorDeviceClass.CONNECTIVITY
     _attr_entity_category = EntityCategory.DIAGNOSTIC
+    # Keep the sampled timestamp for compatibility, but avoid duplicating its
+    # recorded attribute payload. The last_telemetry sensor records the samples.
+    _unrecorded_attributes = frozenset({"last_successful_update"})
 
     def __init__(self, coordinator):
         super().__init__(coordinator, "local_connection")
@@ -80,7 +84,7 @@ class S8LocalConnectionBinary(S8OmniEntity, BinarySensorEntity):
 
     @property
     def extra_state_attributes(self):
-        last = self.coordinator.last_successful_update
+        last = self.coordinator.diagnostic_last_successful_update
         poll = self.coordinator.last_poll_success
         return {
             "channel": "tuya_lan",
@@ -89,5 +93,6 @@ class S8LocalConnectionBinary(S8OmniEntity, BinarySensorEntity):
             "has_successful_snapshot": last is not None,
             "scan_interval_seconds": self.coordinator.scan_interval_seconds,
             "stale_after_seconds": self.coordinator.stale_after_seconds,
+            "timestamp_publish_interval_seconds": DIAGNOSTIC_TIMESTAMP_INTERVAL_SECONDS,
             "last_successful_update": last.isoformat() if last is not None else None,
         }

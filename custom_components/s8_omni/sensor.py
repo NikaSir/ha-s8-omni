@@ -7,6 +7,7 @@ from homeassistant.helpers.entity import EntityCategory
 
 from .const import (
     DOMAIN,
+    DIAGNOSTIC_TIMESTAMP_INTERVAL_SECONDS,
     DP_BATTERY,
     DP_CLEAN_AREA,
     DP_CLEAN_TIME,
@@ -144,6 +145,7 @@ class S8CompositeStatusSensor(S8OmniEntity, SensorEntity):
 
 
 class S8LastTelemetrySensor(S8OmniEntity, SensorEntity):
+    """Sampled diagnostic timestamp; not the source of freshness decisions."""
     _attr_name = "Последняя телеметрия"
     _attr_device_class = SensorDeviceClass.TIMESTAMP
     _attr_entity_category = EntityCategory.DIAGNOSTIC
@@ -157,7 +159,13 @@ class S8LastTelemetrySensor(S8OmniEntity, SensorEntity):
 
     @property
     def native_value(self):
-        return self.coordinator.last_successful_update
+        return self.coordinator.diagnostic_last_successful_update
+
+    @property
+    def extra_state_attributes(self):
+        return {
+            "timestamp_publish_interval_seconds": DIAGNOSTIC_TIMESTAMP_INTERVAL_SECONDS,
+        }
 
 
 class S8TelemetryAgeSensor(S8OmniEntity, SensorEntity):
